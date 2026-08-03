@@ -53,3 +53,18 @@ rejected to catch typos.
 
 The module stays intentionally small so other Go projects can depend on it
 without pulling in a full agent framework.
+
+## Install
+
+Requires Go 1.26.1 or newer.
+
+```bash
+go get github.com/nijaru/agentskills
+```
+
+## Development
+
+```bash
+go test ./...
+go vet ./...
+```
